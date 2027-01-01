@@ -16,13 +16,13 @@
   <text class="title" x="20" y="28">Top Languages by Commit</text>
   <text class="sub" x="20" y="45">counted by commits, not bytes</text>
   <g>
-    <rect x="20.00" y="62" width="271.98" height="14" fill="#3178c6" />
-    <rect x="291.98" y="62" width="23.13" height="14" fill="#e34c26" />
-    <rect x="315.11" y="62" width="18.57" height="14" fill="#00B4AB" />
-    <rect x="333.68" y="62" width="16.04" height="14" fill="#3572A5" />
-    <rect x="349.72" y="62" width="12.53" height="14" fill="#4F5D95" />
-    <rect x="362.25" y="62" width="10.07" height="14" fill="#f7523f" />
-    <rect x="372.32" y="62" width="27.68" height="14" fill="#bdbdbd" />
+    <rect x="20.00" y="62" width="271.94" height="14" fill="#3178c6" />
+    <rect x="291.94" y="62" width="23.82" height="14" fill="#e34c26" />
+    <rect x="315.76" y="62" width="18.19" height="14" fill="#00B4AB" />
+    <rect x="333.95" y="62" width="15.71" height="14" fill="#3572A5" />
+    <rect x="349.66" y="62" width="12.27" height="14" fill="#4F5D95" />
+    <rect x="361.93" y="62" width="9.86" height="14" fill="#f7523f" />
+    <rect x="371.80" y="62" width="28.20" height="14" fill="#bdbdbd" />
   </g>
   <g>
     <rect x="20" y="91" width="10" height="10" rx="2" fill="#3178c6" />
@@ -30,22 +30,22 @@
     <text class="pct" x="198" y="100" text-anchor="end">71.6%</text>
     <rect x="215" y="91" width="10" height="10" rx="2" fill="#e34c26" />
     <text class="legend" x="232" y="100">HTML</text>
-    <text class="pct" x="393" y="100" text-anchor="end">6.1%</text>
+    <text class="pct" x="393" y="100" text-anchor="end">6.3%</text>
     <rect x="20" y="113" width="10" height="10" rx="2" fill="#00B4AB" />
     <text class="legend" x="37" y="122">Dart</text>
-    <text class="pct" x="198" y="122" text-anchor="end">4.9%</text>
+    <text class="pct" x="198" y="122" text-anchor="end">4.8%</text>
     <rect x="215" y="113" width="10" height="10" rx="2" fill="#3572A5" />
     <text class="legend" x="232" y="122">Python</text>
-    <text class="pct" x="393" y="122" text-anchor="end">4.2%</text>
+    <text class="pct" x="393" y="122" text-anchor="end">4.1%</text>
     <rect x="20" y="135" width="10" height="10" rx="2" fill="#4F5D95" />
     <text class="legend" x="37" y="144">PHP</text>
-    <text class="pct" x="198" y="144" text-anchor="end">3.3%</text>
+    <text class="pct" x="198" y="144" text-anchor="end">3.2%</text>
     <rect x="215" y="135" width="10" height="10" rx="2" fill="#f7523f" />
     <text class="legend" x="232" y="144">Blade</text>
-    <text class="pct" x="393" y="144" text-anchor="end">2.7%</text>
+    <text class="pct" x="393" y="144" text-anchor="end">2.6%</text>
     <rect x="20" y="157" width="10" height="10" rx="2" fill="#bdbdbd" />
     <text class="legend" x="37" y="166">Other</text>
-    <text class="pct" x="198" y="166" text-anchor="end">7.3%</text>
+    <text class="pct" x="198" y="166" text-anchor="end">7.4%</text>
   </g>
-  <text class="foot" x="20" y="204">5,094 commits across 77 repos · public and private · 2026-12-25</text>
+  <text class="foot" x="20" y="204">5,201 commits across 78 repos · public and private · 2027-01-01</text>
 </svg>
